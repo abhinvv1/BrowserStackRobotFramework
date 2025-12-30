@@ -1,0 +1,13 @@
+# BrowserStack SDK Robot Framework iOS App Automate
+# Versions as specified:
+# - selenium/4.15.2
+# - browserstack.browserstackSDK: robot-pythonagent/1.33.8
+
+# Core Dependencies
+selenium>=4.26.0
+robotframework>=6.1,<7.0
+robotframework-appiumlibrary>=3.2
+Appium-Python-Client>=5.1.1
+
+# BrowserStack SDK
+browserstack-sdk>=1.33.8

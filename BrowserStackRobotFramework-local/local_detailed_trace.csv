@@ -1,0 +1,272 @@
+Seq,Command,Start_ms,End_ms,Duration_ms,Gap_from_prev_ms,Start_time,Params,Status
+1,newSession,1.3,3092.6,3091.4,0.0,20:05:51.664,"{'capabilities': {'firstMatch': [{}], 'alwaysMatch",OK
+2,w3cExecuteScript,3101.2,3162.9,61.6,8.6,20:05:51.735,script=mobile: queryAppState,OK
+3,findElements,3165.0,3251.7,86.7,2.1,20:05:51.824,accessibility id=LaunchView_LoadingAnimationVie,OK
+4,findElements,3254.5,3293.3,38.7,2.8,20:05:51.865,accessibility id=FarmName,OK
+5,screenshot,3293.6,3479.6,186.1,0.3,20:05:52.051,,OK
+6,findElements,3494.2,3541.4,47.2,14.6,20:05:52.113,accessibility id=Login_PasswordEntry,OK
+7,screenshot,3541.9,3684.9,143.0,0.4,20:05:52.257,,OK
+8,findElements,3690.7,3721.4,30.8,5.8,20:05:52.293,accessibility id=Dashboard_EventCategoryList,OK
+9,screenshot,3721.8,3856.4,134.6,0.3,20:05:52.428,,OK
+10,findElements,4117.8,4236.6,118.8,261.4,20:05:52.808,accessibility id=FarmName,OK
+11,screenshot,4237.8,4518.5,280.7,1.3,20:05:53.090,,OK
+12,findElements,4525.5,4666.7,141.2,6.9,20:05:53.239,accessibility id=Login_PasswordEntry,OK
+13,getElementAttribute,4666.8,4751.0,84.2,0.1,20:05:53.323,,OK
+14,findElements,4761.5,4856.3,94.7,10.5,20:05:53.428,accessibility id=Login_PasswordEntry,OK
+15,getElementAttribute,4856.4,4906.7,50.3,0.1,20:05:53.479,,OK
+16,findElements,4912.5,5003.8,91.3,5.8,20:05:53.576,accessibility id=Login_LogoImage,OK
+17,findElements,5007.2,5112.7,105.5,3.4,20:05:53.685,accessibility id=Login_LogoImage,OK
+18,isElementDisplayed,5112.8,5173.9,61.1,0.1,20:05:53.746,,OK
+19,findElements,5175.6,5299.7,124.1,1.7,20:05:53.872,accessibility id=Login_LogoImage,OK
+20,isElementDisplayed,5299.8,5352.6,52.7,0.1,20:05:53.924,,OK
+21,findElements,5355.0,5450.9,95.9,2.4,20:05:54.023,accessibility id=Login_LogoImage,OK
+22,getElementRect,5451.0,5504.2,53.1,0.1,20:05:54.076,,OK
+23,getElementRect,5504.2,5541.1,36.9,0.1,20:05:54.113,,OK
+24,actions,5541.3,7221.5,1680.2,0.2,20:05:55.793,"{'actions': [{'type': 'pointer', 'parameters': {'p",OK
+25,screenshot,7230.8,7541.1,310.3,9.3,20:05:56.113,,OK
+26,findElements,8549.5,8828.1,278.6,1008.4,20:05:57.400,accessibility id=SettingsView_MainView,OK
+27,findElements,8834.0,9068.9,234.9,5.9,20:05:57.641,accessibility id=SettingsView_MainView,OK
+28,isElementDisplayed,9069.1,9218.7,149.5,0.2,20:05:57.790,,OK
+29,findElements,9224.3,9561.0,336.7,5.7,20:05:58.133,accessibility id=ComboBoxView_Text,OK
+30,findElements,9570.0,10008.3,438.3,9.0,20:05:58.580,accessibility id=ComboBoxView_Text,OK
+31,getElementText,10008.6,10099.2,90.6,0.3,20:05:58.671,,OK
+32,findElements,10105.4,10459.8,354.4,6.2,20:05:59.032,accessibility id=ComboBoxView_Text,OK
+33,findElements,10467.1,10838.3,371.2,7.3,20:05:59.410,accessibility id=ComboBoxView_Text,OK
+34,clickElement,10838.5,11470.2,631.7,0.2,20:06:00.042,,OK
+35,findElements,11978.7,12332.2,353.4,508.5,20:06:00.904,xpath=//XCUIElementTypeTable,OK
+36,findElements,12337.9,12638.3,300.5,5.7,20:06:01.210,xpath=//XCUIElementTypeTable,OK
+37,isElementDisplayed,12638.5,12720.6,82.1,0.1,20:06:01.292,,OK
+38,findElements,12723.6,12923.5,200.0,3.0,20:06:01.495,accessibility id=ComboBoxCell_Dev,OK
+39,findElements,12927.2,13130.1,202.9,3.7,20:06:01.702,accessibility id=ComboBoxCell_Dev,OK
+40,isElementDisplayed,13130.3,13250.3,120.0,0.2,20:06:01.822,,OK
+41,findElements,13259.1,13475.9,216.8,8.8,20:06:02.048,accessibility id=ComboBoxCell_Dev,OK
+42,clickElement,13476.1,14086.3,610.2,0.2,20:06:02.658,,OK
+43,findElements,14594.2,14768.5,174.3,507.9,20:06:03.340,xpath=//XCUIElementTypeTable,OK
+44,screenshot,14769.9,15075.6,305.7,1.4,20:06:03.647,,OK
+45,findElements,15087.0,15429.9,343.0,11.4,20:06:04.002,accessibility id=ComboBoxView_Text,OK
+46,getElementText,15430.2,15522.9,92.8,0.2,20:06:04.095,,OK
+47,getWindowRect,15529.5,15653.0,123.5,6.6,20:06:04.225,,OK
+48,getWindowRect,15653.9,15776.9,122.9,0.9,20:06:04.349,,OK
+49,w3cExecuteScript,15789.1,22137.5,6348.4,12.2,20:06:10.709,script=mobile: scroll,OK
+50,findElements,22145.6,22423.8,278.2,8.1,20:06:10.996,accessibility id=SettingsView_SaveButton,OK
+51,findElements,22429.2,22623.8,194.6,5.4,20:06:11.196,accessibility id=SettingsView_SaveButton,OK
+52,isElementDisplayed,22624.0,22722.9,98.9,0.2,20:06:11.295,,OK
+53,findElements,22728.5,22912.2,183.8,5.6,20:06:11.484,accessibility id=SettingsView_SaveButton,OK
+54,clickElement,22912.4,23805.3,892.9,0.2,20:06:12.377,,OK
+55,screenshot,23811.0,24024.6,213.7,5.6,20:06:12.596,,OK
+56,findElements,24030.8,24125.0,94.3,6.1,20:06:12.697,accessibility id=Login_LogoImage,OK
+57,findElements,24128.0,24222.2,94.2,3.0,20:06:12.794,accessibility id=Login_PasswordEntry,OK
+58,findElements,24225.4,24678.4,453.0,3.2,20:06:13.250,xpath=//*[@*='Login_UserNameEntry'],OK
+59,findElements,24680.5,25080.6,400.1,2.1,20:06:13.652,xpath=//*[@*='Login_UserNameEntry'],OK
+60,isElementDisplayed,25080.7,25109.1,28.4,0.1,20:06:13.681,,OK
+61,findElements,25111.7,25499.7,388.0,2.6,20:06:14.072,xpath=//*[@*='Login_UserNameEntry'],OK
+62,clear,25499.8,26744.5,1244.7,0.1,20:06:15.316,,OK
+63,findElements,27056.0,29317.7,2261.7,311.5,20:06:17.890,xpath=//*[@*='Login_UserNameEntry'],OK
+64,sendKeysToElement,29317.9,30411.8,1093.9,0.2,20:06:18.984,text=sh_mobile_remote_ios,OK
+65,findElements,30416.8,30687.5,270.7,5.0,20:06:19.259,accessibility id=Login_PasswordEntry,OK
+66,findElements,30693.4,30933.7,240.3,5.9,20:06:19.506,accessibility id=Login_PasswordEntry,OK
+67,isElementDisplayed,30933.8,31066.4,132.6,0.1,20:06:19.638,,OK
+68,findElements,31075.9,31300.8,225.0,9.5,20:06:19.873,accessibility id=Login_PasswordEntry,OK
+69,clear,31301.0,31423.3,122.4,0.2,20:06:19.995,,OK
+70,findElements,31737.0,31997.9,261.0,313.6,20:06:20.570,accessibility id=Login_PasswordEntry,OK
+71,sendKeysToElement,31998.1,33205.2,1207.2,0.1,20:06:21.777,text=SHauto12!,OK
+72,findElements,33210.3,35110.0,1899.6,5.1,20:06:23.682,xpath=//*[@*='Login_FarmIdEntry'],OK
+73,findElements,35112.8,36643.0,1530.2,2.8,20:06:25.215,xpath=//*[@*='Login_FarmIdEntry'],OK
+74,isElementDisplayed,36643.1,36685.9,42.8,0.1,20:06:25.258,,OK
+75,findElements,36689.2,38028.9,1339.8,3.2,20:06:26.601,xpath=//*[@*='Login_FarmIdEntry'],OK
+76,clear,38029.1,38839.1,810.0,0.2,20:06:27.411,,OK
+77,findElements,39148.9,40819.1,1670.2,309.8,20:06:29.391,xpath=//*[@*='Login_FarmIdEntry'],OK
+78,sendKeysToElement,40819.3,41408.9,589.6,0.1,20:06:29.981,text=EU2860713,OK
+79,w3cExecuteScript,41413.6,42691.0,1277.4,4.7,20:06:31.263,script=mobile: hideKeyboard,OK
+80,findElements,42700.2,42819.6,119.4,9.1,20:06:31.391,accessibility id=Login_ApplyButton,OK
+81,findElements,42824.9,42948.3,123.4,5.4,20:06:31.520,accessibility id=Login_ApplyButton,OK
+82,clickElement,42948.4,43821.6,873.2,0.1,20:06:32.393,,OK
+83,screenshot,43826.3,44028.8,202.5,4.6,20:06:32.601,,OK
+84,findElements,44034.9,44146.6,111.7,6.1,20:06:32.718,accessibility id=ProgressDialog_AnimationView,OK
+85,findElements,44405.4,44571.4,166.0,258.8,20:06:33.143,accessibility id=ProgressDialog_AnimationView,OK
+86,findElements,44832.3,44990.3,158.0,260.9,20:06:33.562,accessibility id=ProgressDialog_AnimationView,OK
+87,findElements,45250.1,45413.5,163.4,259.8,20:06:33.985,accessibility id=ProgressDialog_AnimationView,OK
+88,findElements,45674.3,45836.2,161.8,260.9,20:06:34.408,accessibility id=ProgressDialog_AnimationView,OK
+89,findElements,46096.7,46261.4,164.7,260.5,20:06:34.833,accessibility id=ProgressDialog_AnimationView,OK
+90,findElements,46522.7,46664.9,142.2,261.3,20:06:35.237,accessibility id=ProgressDialog_AnimationView,OK
+91,findElements,46927.6,47063.7,136.1,262.7,20:06:35.635,accessibility id=ProgressDialog_AnimationView,OK
+92,findElements,47325.0,47598.2,273.2,261.4,20:06:36.170,accessibility id=ProgressDialog_AnimationView,OK
+93,findElements,47858.7,48038.8,180.0,260.6,20:06:36.611,accessibility id=ProgressDialog_AnimationView,OK
+94,findElements,48297.1,48412.7,115.6,258.4,20:06:36.985,accessibility id=ProgressDialog_AnimationView,OK
+95,findElements,48670.9,48774.4,103.5,258.2,20:06:37.346,accessibility id=ProgressDialog_AnimationView,OK
+96,findElements,49035.5,49139.9,104.4,261.0,20:06:37.712,accessibility id=ProgressDialog_AnimationView,OK
+97,findElements,49400.4,49559.6,159.2,260.5,20:06:38.131,accessibility id=ProgressDialog_AnimationView,OK
+98,findElements,49823.3,49964.3,141.0,263.8,20:06:38.536,accessibility id=ProgressDialog_AnimationView,OK
+99,findElements,50223.9,50376.9,152.9,259.6,20:06:38.949,accessibility id=ProgressDialog_AnimationView,OK
+100,findElements,50636.8,50780.0,143.2,259.9,20:06:39.352,accessibility id=ProgressDialog_AnimationView,OK
+101,findElements,51042.0,51168.0,126.0,262.0,20:06:39.740,accessibility id=ProgressDialog_AnimationView,OK
+102,findElements,51427.0,51587.2,160.1,259.1,20:06:40.159,accessibility id=ProgressDialog_AnimationView,OK
+103,findElements,51846.2,51999.1,153.0,259.0,20:06:40.571,accessibility id=ProgressDialog_AnimationView,OK
+104,findElements,52262.1,52416.6,154.5,263.0,20:06:40.988,accessibility id=ProgressDialog_AnimationView,OK
+105,findElements,52674.8,52770.3,95.5,258.3,20:06:41.342,accessibility id=ProgressDialog_AnimationView,OK
+106,findElements,53027.4,53156.8,129.3,257.1,20:06:41.729,accessibility id=ProgressDialog_AnimationView,OK
+107,findElements,53416.3,53536.6,120.3,259.5,20:06:42.108,accessibility id=ProgressDialog_AnimationView,OK
+108,findElements,53799.8,53956.8,157.0,263.2,20:06:42.529,accessibility id=ProgressDialog_AnimationView,OK
+109,findElements,54218.6,54460.0,241.4,261.8,20:06:43.032,accessibility id=ProgressDialog_AnimationView,OK
+110,findElements,54723.5,55071.2,347.7,263.5,20:06:43.643,accessibility id=ProgressDialog_AnimationView,OK
+111,findElements,55333.6,55652.2,318.6,262.4,20:06:44.224,accessibility id=ProgressDialog_AnimationView,OK
+112,screenshot,55653.6,55877.5,224.0,1.4,20:06:44.449,,OK
+113,screenshot,55888.0,56055.6,167.6,10.5,20:06:44.627,,OK
+114,findElements,56061.5,56356.9,295.4,5.9,20:06:44.929,accessibility id=Navigate up,OK
+115,getElementAttribute,56357.0,56512.6,155.5,0.1,20:06:45.084,,OK
+116,findElements,56520.1,56796.6,276.6,7.5,20:06:45.368,accessibility id=FarmName,OK
+117,getElementAttribute,56796.8,56981.9,185.2,0.2,20:06:45.554,,OK
+118,findElements,56990.3,57142.6,152.3,8.4,20:06:45.714,accessibility id=Login_PasswordEntry,OK
+119,screenshot,57202.3,57406.1,203.7,59.7,20:06:45.978,,OK
+120,findElements,57415.6,57738.1,322.5,9.5,20:06:46.310,accessibility id=Dashboard_EventCategoryList,OK
+121,getElementAttribute,57738.2,57997.1,258.9,0.1,20:06:46.569,,OK
+122,findElements,58006.7,58301.2,294.5,9.6,20:06:46.873,accessibility id=Navigate up,OK
+123,findElements,58307.4,58464.8,157.4,6.1,20:06:47.037,accessibility id=ProgressDialog_AnimationView,OK
+124,screenshot,58465.5,58641.4,175.9,0.7,20:06:47.213,,OK
+125,findElements,58652.6,58991.0,338.4,11.2,20:06:47.563,accessibility id=Navigate up,OK
+126,isElementDisplayed,58991.2,59155.7,164.4,0.2,20:06:47.728,,OK
+127,findElements,59161.7,59468.0,306.3,6.1,20:06:48.040,accessibility id=FarmName,OK
+128,isElementDisplayed,59468.2,59674.6,206.3,0.2,20:06:48.246,,OK
+129,screenshot,59679.7,59880.2,200.6,5.1,20:06:48.452,,OK
+130,findElements,59891.0,60259.6,368.6,10.8,20:06:48.831,accessibility id=FarmName,OK
+131,isElementDisplayed,60259.8,60460.2,200.4,0.2,20:06:49.032,,OK
+132,screenshot,60463.7,60661.3,197.6,3.5,20:06:49.233,,OK
+133,findElements,60674.2,61034.8,360.6,12.9,20:06:49.607,accessibility id=FarmName,OK
+134,isElementDisplayed,61035.0,61241.5,206.5,0.2,20:06:49.813,,OK
+135,screenshot,61246.5,61450.9,204.4,5.0,20:06:50.023,,OK
+136,findElements,61457.0,61820.5,363.5,6.1,20:06:50.392,accessibility id=FarmName,OK
+137,isElementDisplayed,61820.8,62018.5,197.7,0.2,20:06:50.590,,OK
+138,screenshot,62024.6,62294.3,269.7,6.2,20:06:50.866,,OK
+139,findElements,62307.7,62510.8,203.2,13.3,20:06:51.083,accessibility id=ProgressDialog_AnimationView,OK
+140,screenshot,62512.1,62732.1,220.0,1.3,20:06:51.304,,OK
+141,findElements,62743.8,63103.5,359.7,11.7,20:06:51.675,accessibility id=Navigate up,OK
+142,isElementDisplayed,63103.7,63279.4,175.7,0.2,20:06:51.851,,OK
+143,findElements,63284.9,63604.3,319.4,5.5,20:06:52.176,accessibility id=Navigate up,OK
+144,findElements,63613.9,63939.2,325.3,9.7,20:06:52.511,accessibility id=Navigate up,OK
+145,clickElement,63939.3,64845.7,906.4,0.1,20:06:53.418,,OK
+146,screenshot,64850.8,65210.0,359.2,5.2,20:06:53.782,,OK
+147,findElements,65214.4,65584.4,369.9,4.5,20:06:54.156,accessibility id=FarmName,OK
+148,findElements,65589.1,65869.5,280.4,4.7,20:06:54.441,accessibility id=FarmName,OK
+149,isElementDisplayed,65869.6,66030.0,160.4,0.1,20:06:54.602,,OK
+150,findElements,66032.9,66187.6,154.8,2.9,20:06:54.760,accessibility id=ProgressDialog_AnimationView,OK
+151,screenshot,66188.8,66349.8,160.9,1.2,20:06:54.922,,OK
+152,findElements,66357.1,66713.0,355.9,7.4,20:06:55.285,accessibility id=Menu_ReportEvent,OK
+153,isElementDisplayed,66713.2,66891.9,178.7,0.2,20:06:55.464,,OK
+154,findElements,66893.9,67229.2,335.3,2.0,20:06:55.801,accessibility id=Menu_ReportEvent,OK
+155,findElements,67240.6,67622.7,382.0,11.4,20:06:56.195,accessibility id=Menu_ReportEvent,OK
+156,clickElement,67622.9,68613.8,991.0,0.2,20:06:57.186,,OK
+157,screenshot,68619.9,68862.6,242.7,6.1,20:06:57.434,,OK
+158,findElements,69871.9,70213.9,341.9,1009.4,20:06:58.786,accessibility id=EventCell_Calving,OK
+159,isElementDisplayed,70214.2,70376.3,162.1,0.4,20:06:58.948,,OK
+160,findElements,70379.6,70663.1,283.6,3.2,20:06:59.235,accessibility id=EventCell_Calving,OK
+161,findElements,70672.1,70942.9,270.8,9.0,20:06:59.515,accessibility id=EventCell_Calving,OK
+162,clickElement,70943.0,71545.5,602.4,0.1,20:07:00.117,,OK
+163,screenshot,71550.4,71837.0,286.6,4.9,20:07:00.409,,OK
+164,findElements,72844.8,73042.9,198.1,1007.9,20:07:01.615,accessibility id=SelectAnimalView_GroupRadioBut,OK
+165,screenshot,73044.4,73206.5,162.1,1.5,20:07:01.778,,OK
+166,findElements,74219.5,74374.7,155.3,1013.0,20:07:02.947,accessibility id=SelectAnimalView_GroupRadioBut,OK
+167,isElementDisplayed,74374.9,74449.8,74.9,0.1,20:07:03.022,,OK
+168,screenshot,74451.8,74598.9,147.1,2.0,20:07:03.171,,OK
+169,findElements,74604.8,74749.7,144.9,6.0,20:07:03.322,accessibility id=SelectAnimalView_GroupRadioBut,OK
+170,findElements,74754.5,76541.2,1786.7,4.9,20:07:05.113,accessibility id=SelectAnimalView_GroupRadioBut,OK
+171,clickElement,76541.5,78723.1,2181.5,0.3,20:07:07.295,,OK
+172,screenshot,78728.3,78889.6,161.3,5.2,20:07:07.461,,OK
+173,findElements,79900.0,80198.3,298.3,1010.4,20:07:08.770,accessibility id=SelectAnimalView_SearchField,OK
+174,findElements,80204.0,80460.3,256.3,5.7,20:07:09.032,accessibility id=SelectAnimalView_SearchField,OK
+175,isElementDisplayed,80460.4,80592.9,132.5,0.1,20:07:09.165,,OK
+176,findElements,80598.6,80848.4,249.7,5.8,20:07:09.420,accessibility id=SelectAnimalView_SearchField,OK
+177,getElementAttribute,80848.5,80973.8,125.4,0.1,20:07:09.546,,OK
+178,findElements,80979.5,81109.8,130.3,5.7,20:07:09.682,accessibility id=ProgressDialog_AnimationView,OK
+179,screenshot,81111.0,81266.0,154.9,1.2,20:07:09.838,,OK
+180,findElements,81276.3,81568.0,291.7,10.4,20:07:10.140,accessibility id=SelectAnimalView_SearchField,OK
+181,clear,81568.2,81701.0,132.7,0.2,20:07:10.273,,OK
+182,findElements,82010.2,82308.6,298.3,309.3,20:07:10.880,accessibility id=SelectAnimalView_SearchField,OK
+183,sendKeysToElement,82308.8,84125.5,1816.7,0.3,20:07:12.697,text=Gr0vSAzmSE,OK
+184,findElements,86140.6,86483.6,343.0,2015.1,20:07:15.055,xpath=//XCUIElementTypeCell[contains,OK
+185,findElements,86492.4,86659.4,167.0,8.8,20:07:15.231,accessibility id=AnimalCell_Gr0vSAzmSE,OK
+186,screenshot,86660.0,86818.3,158.3,0.6,20:07:15.390,,OK
+187,clickElement,86832.4,89681.9,2849.5,14.0,20:07:18.254,,OK
+188,screenshot,89686.5,89868.0,181.5,4.7,20:07:18.440,,OK
+189,w3cExecuteScript,89876.7,89883.6,6.9,8.7,20:07:18.455,script=mobile: queryAppState,OK
+190,screenshot,89886.2,90011.9,125.7,2.6,20:07:18.584,,OK
+191,screenshot,90016.7,90127.3,110.6,4.9,20:07:18.699,,OK
+192,findElements,90131.7,90233.8,102.1,4.4,20:07:18.806,accessibility id=FarmName,OK
+193,screenshot,90236.0,90375.0,138.9,2.2,20:07:18.947,,OK
+194,findElements,90381.5,90489.3,107.8,6.6,20:07:19.061,accessibility id=Login_PasswordEntry,OK
+195,screenshot,90492.0,90642.4,150.4,2.7,20:07:19.214,,OK
+196,findElements,90649.7,90751.3,101.6,7.4,20:07:19.323,accessibility id=Dashboard_EventCategoryList,OK
+197,screenshot,90753.2,90897.5,144.2,1.9,20:07:19.469,,OK
+198,findElements,90904.8,91020.7,115.9,7.3,20:07:19.593,accessibility id=FarmName,OK
+199,screenshot,91022.4,91169.1,146.7,1.7,20:07:19.741,,OK
+200,findElements,91176.0,91297.9,121.9,6.9,20:07:19.870,accessibility id=Login_PasswordEntry,OK
+201,screenshot,91301.6,91455.1,153.5,3.7,20:07:20.027,,OK
+202,findElements,91461.7,91581.7,120.0,6.6,20:07:20.154,accessibility id=Dashboard_EventCategoryList,OK
+203,screenshot,91584.7,91734.0,149.4,3.0,20:07:20.306,,OK
+204,findElements,91740.3,91900.5,160.3,6.2,20:07:20.472,accessibility id=FarmName,OK
+205,screenshot,91903.3,92053.9,150.6,2.8,20:07:20.626,,OK
+206,findElements,92061.8,92171.7,109.9,7.9,20:07:20.744,accessibility id=Login_PasswordEntry,OK
+207,screenshot,92174.0,92332.9,158.8,2.3,20:07:20.905,,OK
+208,findElements,92340.9,92462.9,122.0,8.0,20:07:21.035,accessibility id=Dashboard_EventCategoryList,OK
+209,screenshot,92467.4,92622.9,155.5,4.5,20:07:21.195,,OK
+210,findElements,92629.9,92745.5,115.6,7.0,20:07:21.317,accessibility id=FarmName,OK
+211,screenshot,92747.6,92897.7,150.2,2.0,20:07:21.470,,OK
+212,findElements,92905.6,93016.5,110.9,7.9,20:07:21.588,accessibility id=Login_PasswordEntry,OK
+213,screenshot,93019.2,93164.5,145.3,2.7,20:07:21.736,,OK
+214,findElements,93171.5,93270.4,98.9,7.0,20:07:21.842,accessibility id=Dashboard_EventCategoryList,OK
+215,screenshot,93272.3,93413.6,141.3,1.9,20:07:21.985,,OK
+216,findElements,93420.7,93539.2,118.5,7.1,20:07:22.111,accessibility id=Dashboard_EventCategoryList,OK
+217,screenshot,93540.3,93681.0,140.8,1.0,20:07:22.253,,OK
+218,findElements,93687.2,93793.3,106.1,6.1,20:07:22.365,accessibility id=Navigate up,OK
+219,screenshot,93793.8,93941.4,147.6,0.5,20:07:22.513,,OK
+220,findElements,93949.2,94078.0,128.8,7.8,20:07:22.650,accessibility id=ProgressDialog_AnimationView,OK
+221,screenshot,94079.5,94222.8,143.3,1.5,20:07:22.795,,OK
+222,findElements,94228.9,94339.8,110.9,6.1,20:07:22.912,accessibility id=Navigate up,OK
+223,screenshot,94340.5,94480.4,139.9,0.7,20:07:23.052,,OK
+224,findElements,94485.2,94590.6,105.4,4.8,20:07:23.162,accessibility id=Navigate up,OK
+225,screenshot,94590.9,94724.3,133.4,0.4,20:07:23.296,,OK
+226,findElements,94729.1,94832.5,103.3,4.8,20:07:23.404,accessibility id=FarmName,OK
+227,screenshot,94833.5,94967.3,133.9,1.0,20:07:23.539,,OK
+228,findElements,94971.3,95078.4,107.1,3.9,20:07:23.650,accessibility id=FarmName,OK
+229,screenshot,95079.2,95224.5,145.3,0.7,20:07:23.796,,OK
+230,findElements,95231.5,95347.7,116.2,7.0,20:07:23.920,accessibility id=ProgressDialog_AnimationView,OK
+231,screenshot,95348.8,95495.1,146.3,1.1,20:07:24.067,,OK
+232,findElements,95502.5,95613.1,110.6,7.4,20:07:24.185,accessibility id=Menu_ReportEvent,OK
+233,screenshot,95615.6,95847.7,232.1,2.5,20:07:24.420,,OK
+234,findElements,95854.0,95958.5,104.5,6.3,20:07:24.530,accessibility id=Menu_ReportEvent,OK
+235,screenshot,95959.0,96132.0,173.1,0.5,20:07:24.704,,OK
+236,findElements,96139.8,96281.8,142.0,7.7,20:07:24.854,accessibility id=Menu_ReportEvent,OK
+237,screenshot,96282.2,96427.2,145.0,0.5,20:07:24.999,,OK
+238,findElements,96438.6,96549.7,111.1,11.4,20:07:25.122,accessibility id=Menu_ReportEvent,OK
+239,screenshot,96550.8,96696.9,146.1,1.1,20:07:25.269,,OK
+240,findElements,97707.5,97859.5,152.1,1010.6,20:07:26.431,accessibility id=EventCell_Calving,OK
+241,screenshot,97863.7,98029.4,165.7,4.1,20:07:26.601,,OK
+242,findElements,98035.6,98157.9,122.4,6.2,20:07:26.730,accessibility id=EventCell_Calving,OK
+243,screenshot,98159.3,98310.2,150.9,1.3,20:07:26.882,,OK
+244,findElements,98316.2,98440.2,124.0,6.0,20:07:27.012,accessibility id=EventCell_Calving,OK
+245,screenshot,98440.7,98584.7,144.0,0.6,20:07:27.157,,OK
+246,findElements,98596.8,98707.7,110.9,12.1,20:07:27.280,accessibility id=EventCell_Calving,OK
+247,screenshot,98708.9,98862.9,154.0,1.2,20:07:27.435,,OK
+248,findElements,99875.3,100147.8,272.5,1012.4,20:07:28.720,accessibility id=SelectAnimalView_GroupRadioBut,OK
+249,findElements,100156.2,100400.7,244.5,8.4,20:07:28.973,accessibility id=SelectAnimalView_GroupRadioBut,OK
+250,isElementDisplayed,100400.8,100573.3,172.5,0.1,20:07:29.145,,OK
+251,findElements,100578.9,100776.1,197.1,5.6,20:07:29.348,accessibility id=SelectAnimalView_GroupRadioBut,OK
+252,findElements,100783.1,100996.6,213.5,7.1,20:07:29.569,accessibility id=SelectAnimalView_GroupRadioBut,OK
+253,clickElement,100996.7,101505.1,508.4,0.1,20:07:30.077,,OK
+254,findElements,102512.9,102861.7,348.8,1007.8,20:07:31.434,accessibility id=AnimalCell_SelectAll,OK
+255,findElements,102870.6,103114.9,244.4,8.9,20:07:31.687,accessibility id=AnimalCell_SelectAll,OK
+256,isElementDisplayed,103115.3,103269.9,154.6,0.4,20:07:31.842,,OK
+257,screenshot,103274.3,103428.7,154.4,4.4,20:07:32.001,,OK
+258,findElements,103435.7,103654.7,219.0,7.0,20:07:32.227,accessibility id=AnimalCell_SelectAll,OK
+259,findElements,103664.2,103880.2,216.0,9.5,20:07:32.452,accessibility id=AnimalCell_SelectAll,OK
+260,clickElement,103880.4,106940.8,3060.4,0.2,20:07:35.513,,OK
+261,findElements,106945.7,107190.9,245.3,4.9,20:07:35.763,accessibility id=AnimalCell_SelectAll,OK
+262,findElements,107197.8,107384.8,187.0,6.9,20:07:35.957,accessibility id=AnimalCell_SelectAll,OK
+263,isElementDisplayed,107384.9,107502.4,117.4,0.1,20:07:36.074,,OK
+264,screenshot,107504.8,107668.3,163.5,2.4,20:07:36.240,,OK
+265,findElements,107674.9,107893.1,218.3,6.6,20:07:36.465,accessibility id=AnimalCell_SelectAll,OK
+266,findElements,107902.0,108118.3,216.3,8.9,20:07:36.690,accessibility id=AnimalCell_SelectAll,OK
+267,clickElement,108118.5,111193.2,3074.7,0.2,20:07:39.765,,OK
+268,findElements,111196.6,111344.6,148.0,3.4,20:07:39.916,id=SelectAnimalView_SelectedAnima,OK
+269,screenshot,111345.2,111500.2,155.0,0.6,20:07:40.072,,OK
+270,w3cExecuteScript,111511.3,111517.4,6.1,11.1,20:07:40.089,script=mobile: queryAppState,OK
+271,quit,111523.4,111528.2,4.8,6.0,20:07:40.100,,OK

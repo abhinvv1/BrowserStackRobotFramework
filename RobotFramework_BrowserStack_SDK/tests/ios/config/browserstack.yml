@@ -1,0 +1,65 @@
+# =============================================================================
+# BrowserStack SDK Configuration for iOS App Automate
+# Framework: Robot Framework
+# =============================================================================
+
+# BrowserStack Credentials
+# Set via environment variables or directly here
+userName: 
+accessKey: 
+
+# Framework
+framework: robot
+
+# App URL (uploaded to BrowserStack)
+app: bs://f335ad0119adac5451656b5723d2103d3e9b53ce
+
+# =============================================================================
+# Platform Configuration - iOS Device
+# =============================================================================
+platforms:
+  - platformName: ios
+    deviceName: iPhone 15 Pro
+    platformVersion: 17.*
+
+# =============================================================================
+# Parallel Execution
+# =============================================================================
+parallelsPerPlatform: 1
+
+# =============================================================================
+# Build & Project Information
+# =============================================================================
+projectName: Replay SH_Dairy
+buildName: Retry 2 Flag true Robot Framework SDK iOS Test
+
+# =============================================================================
+# BrowserStack Features
+# =============================================================================
+debug: false
+networkLogs: true
+video: true
+interactiveDebugging: true
+percy: false
+
+# =============================================================================
+# Appium Capabilities
+# =============================================================================
+appiumVersion: 2.4.1
+automationName: XCUITest
+autoAcceptAlerts: true
+autoGrantPermissions: true
+
+# =============================================================================
+# Session Settings
+# =============================================================================
+# sessionName and sessionStatus are automatically picked from test names
+testContextOptions:
+  skipSessionName: false
+  skipSessionStatus: false
+
+# =============================================================================
+# Test Observability (Optional)
+# =============================================================================
+testObservability: true
+accessibility: true

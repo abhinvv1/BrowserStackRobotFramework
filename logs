@@ -1,0 +1,1312 @@
+[app@performancetest-auto-001-ec2-use1b-prod BrowserStackRobotFramework]$ robot --variable PLATFORM:lambdatest Tests/unified/ios/UnifiedTestiOS.robot
+==============================================================================
+UnifiedTestiOS :: Unified iOS Test Suite - Supports BrowserStack, LambdaTes...
+==============================================================================
+iOS Base Test Single Iteration :: Executes complete iOS test suite... ========================================
+TIMING INITIALIZED AT: 2025-12-27 13:08:28.395954
+Platform: lambdatest
+========================================
+TIMING START: SETUP: Open iOS App on lambdatest at 2025-12-27 13:08:28.402995
+Opening iOS app on LambdaTest...
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+LambdaTest iOS app opened successfully
+TIMING END: SETUP: Open iOS App on lambdatest at 2025-12-27 13:08:48.293374 (Duration: 19885.1ms)
+.========================================
+.UNIFIED iOS TEST SUITE
+.Platform: lambdatest
+.Device: iPhone 15 Pro (iOS 17)
+.App: AWS Device Farm Sample App
+.========================================
+.Starting iOS base test with 1 iteration(s)
+Platform: lambdatest
+========== ITERATION 1/1 ==========
+TIMING START: Phase 1: Find Elements at 2025-12-27 13:08:48.309965
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found app title element
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #1: 361.15ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #2: 356.55ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #3: 354.3ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #4: 360.72ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #5: 362.75ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+TIMING END: Phase 1: Find Elements at 2025-12-27 13:08:58.594364 (Duration: 10281.41ms)
+TIMING START: Phase 2: Navigate to HTTP at 2025-12-27 13:08:58.599414
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+TIMING END: Phase 2: Navigate to HTTP at 2025-12-27 13:09:02.754204 (Duration: 4106.09ms)
+TIMING START: Phase 3: Enter URL at 2025-12-27 13:09:02.896541
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Navigation bar count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Page source length: 15065 chars
+TIMING END: Phase 3: Enter URL at 2025-12-27 13:09:06.052942 (Duration: 3153.21ms)
+TIMING START: Phase 4: Pinch and Home at 2025-12-27 13:09:06.058402
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Pinch gesture result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Home button click: True
+TIMING END: Phase 4: Pinch and Home at 2025-12-27 13:09:09.575011 (Duration: 3513.44ms)
+TIMING START: Phase 5: Element Properties at 2025-12-27 13:09:09.580156
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+App title element count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element text: AWS Device Farm Sample app
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Contexts: ['NATIVE_APP']
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Screenshot captured: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Clear element result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Attribute 'name': AWS Device Farm Sample app
+TIMING END: Phase 5: Element Properties at 2025-12-27 13:09:22.733774 (Duration: 13150.15ms)
+TIMING START: Phase 6: Touch Actions at 2025-12-27 13:09:22.739342
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (196, 125) result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element rect: {'x': 58, 'y': 113, 'width': 277, 'height': 24}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Long press at (100, 200) result: True
+TIMING END: Phase 6: Touch Actions at 2025-12-27 13:09:26.701487 (Duration: 3958.85ms)
+TIMING START: Phase 7: Window and Swipe at 2025-12-27 13:09:26.707090
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Window dimensions: 393x852
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Swipe down result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (100, 200) result: True
+TIMING END: Phase 7: Window and Swipe at 2025-12-27 13:09:28.860057 (Duration: 2148.16ms)
+TIMING START: Phase 8: HTTP and Go at 2025-12-27 13:09:28.865670
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Go button click: True
+TIMING END: Phase 8: HTTP and Go at 2025-12-27 13:09:36.279838 (Duration: 7410.71ms)
+TIMING START: Phase 9: Webview Context at 2025-12-27 13:09:36.285608
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Available contexts: ['NATIVE_APP', 'WEBVIEW_687.1']
+Switching to webview: WEBVIEW_687.1
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Single Iteration :: Executes complete iOS test suite... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Could not switch to webview context
+TIMING END: Phase 9: Webview Context at 2025-12-27 13:09:36.978334 (Duration: 689.57ms)
+========== ALL 1 ITERATIONS COMPLETE ==========
+========================================
+iOS TEST SUITE COMPLETE
+Platform: lambdatest
+Iterations: 1
+Total Execution Time: 48681.85ms
+========================================
+.TIMING START: TEARDOWN: Close App at 2025-12-27 13:09:36.994416
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+TIMING END: TEARDOWN: Close App at 2025-12-27 13:09:37.211246 (Duration: 213.37ms)
+================================================================================
+DETAILED TIMING SUMMARY
+================================================================================
+Platform: lambdatest
+Test Start: 2025-12-27 13:08:28.395954
+Test End: 2025-12-27 13:09:37.218915
+Total Duration: 68824.42ms (68.82442s)
+--------------------------------------------------------------------------------
+STEP-BY-STEP BREAKDOWN:
+--------------------------------------------------------------------------------
+1. SETUP: Open iOS App on lambdatest
+- Start: 2025-12-27 13:08:28.402995
+- End: 2025-12-27 13:08:48.293374
+- Duration: 19885.1ms (28.89% of total)
+--------------------------------------------------------------------------------
+2. Phase 1: Find Elements
+- Start: 2025-12-27 13:08:48.309965
+- End: 2025-12-27 13:08:58.594364
+- Duration: 10281.41ms (14.94% of total)
+--------------------------------------------------------------------------------
+3. Phase 2: Navigate to HTTP
+- Start: 2025-12-27 13:08:58.599414
+- End: 2025-12-27 13:09:02.754204
+- Duration: 4106.09ms (5.97% of total)
+--------------------------------------------------------------------------------
+4. Phase 3: Enter URL
+- Start: 2025-12-27 13:09:02.896541
+- End: 2025-12-27 13:09:06.052942
+- Duration: 3153.21ms (4.58% of total)
+--------------------------------------------------------------------------------
+5. Phase 4: Pinch and Home
+- Start: 2025-12-27 13:09:06.058402
+- End: 2025-12-27 13:09:09.575011
+- Duration: 3513.44ms (5.1% of total)
+--------------------------------------------------------------------------------
+6. Phase 5: Element Properties
+- Start: 2025-12-27 13:09:09.580156
+- End: 2025-12-27 13:09:22.733774
+- Duration: 13150.15ms (19.11% of total)
+--------------------------------------------------------------------------------
+7. Phase 6: Touch Actions
+- Start: 2025-12-27 13:09:22.739342
+- End: 2025-12-27 13:09:26.701487
+- Duration: 3958.85ms (5.75% of total)
+--------------------------------------------------------------------------------
+8. Phase 7: Window and Swipe
+- Start: 2025-12-27 13:09:26.707090
+- End: 2025-12-27 13:09:28.860057
+- Duration: 2148.16ms (3.12% of total)
+--------------------------------------------------------------------------------
+9. Phase 8: HTTP and Go
+- Start: 2025-12-27 13:09:28.865670
+- End: 2025-12-27 13:09:36.279838
+- Duration: 7410.71ms (10.77% of total)
+--------------------------------------------------------------------------------
+10. Phase 9: Webview Context
+- Start: 2025-12-27 13:09:36.285608
+- End: 2025-12-27 13:09:36.978334
+- Duration: 689.57ms (1.0% of total)
+--------------------------------------------------------------------------------
+11. TEARDOWN: Close App
+- Start: 2025-12-27 13:09:36.994416
+- End: 2025-12-27 13:09:37.211246
+- Duration: 213.37ms (0.31% of total)
+--------------------------------------------------------------------------------
+================================================================================
+END OF TIMING SUMMARY
+================================================================================
+
+========== HTTP TRACE SUMMARY ==========
+Total Commands: 78
+Total HTTP Time (lambdatest): 62080.5272012949ms
+Total Gap Time (Robot/Client): 6714.882478117943ms
+iOS Base Test Single Iteration :: Executes complete iOS test suite... | PASS |
+------------------------------------------------------------------------------
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... ========================================
+TIMING INITIALIZED AT: 2025-12-27 13:09:37.328699
+Platform: lambdatest
+========================================
+TIMING START: SETUP: Open iOS App on lambdatest at 2025-12-27 13:09:37.335914
+Opening iOS app on LambdaTest...
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+LambdaTest iOS app opened successfully
+TIMING END: SETUP: Open iOS App on lambdatest at 2025-12-27 13:10:02.573975 (Duration: 25222.79ms)
+.========================================
+.UNIFIED iOS TEST SUITE (3 iterations)
+.Platform: lambdatest
+.Device: iPhone 15 Pro (iOS 17)
+.App: AWS Device Farm Sample App
+.========================================
+.Starting iOS base test with 3 iteration(s)
+Platform: lambdatest
+========== ITERATION 1/3 ==========
+TIMING START: Phase 1: Find Elements at 2025-12-27 13:10:02.703866
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found app title element
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #1: 384.48ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #2: 362.9ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #3: 365.58ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #4: 359.79ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #5: 461.17ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+TIMING END: Phase 1: Find Elements at 2025-12-27 13:10:13.344000 (Duration: 10636.45ms)
+TIMING START: Phase 2: Navigate to HTTP at 2025-12-27 13:10:13.349636
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+TIMING END: Phase 2: Navigate to HTTP at 2025-12-27 13:10:17.346473 (Duration: 3993.43ms)
+TIMING START: Phase 3: Enter URL at 2025-12-27 13:10:17.352130
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Navigation bar count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Page source length: 15065 chars
+TIMING END: Phase 3: Enter URL at 2025-12-27 13:10:20.505342 (Duration: 3150.25ms)
+TIMING START: Phase 4: Pinch and Home at 2025-12-27 13:10:20.510244
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Pinch gesture result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Home button click: True
+TIMING END: Phase 4: Pinch and Home at 2025-12-27 13:10:24.008336 (Duration: 3494.31ms)
+TIMING START: Phase 5: Element Properties at 2025-12-27 13:10:24.015149
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+App title element count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element text: AWS Device Farm Sample app
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Contexts: ['NATIVE_APP']
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Screenshot captured: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Clear element result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Attribute 'name': AWS Device Farm Sample app
+TIMING END: Phase 5: Element Properties at 2025-12-27 13:10:37.102971 (Duration: 13084.86ms)
+TIMING START: Phase 6: Touch Actions at 2025-12-27 13:10:37.109818
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (196, 125) result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element rect: {'x': 58, 'y': 113, 'width': 277, 'height': 24}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Long press at (100, 200) result: True
+TIMING END: Phase 6: Touch Actions at 2025-12-27 13:10:41.080011 (Duration: 3966.76ms)
+TIMING START: Phase 7: Window and Swipe at 2025-12-27 13:10:41.085191
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Window dimensions: 393x852
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Swipe down result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (100, 200) result: True
+TIMING END: Phase 7: Window and Swipe at 2025-12-27 13:10:43.068788 (Duration: 1980.27ms)
+TIMING START: Phase 8: HTTP and Go at 2025-12-27 13:10:43.074573
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Go button click: True
+TIMING END: Phase 8: HTTP and Go at 2025-12-27 13:10:50.467715 (Duration: 7389.85ms)
+TIMING START: Phase 9: Webview Context at 2025-12-27 13:10:50.472720
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Available contexts: ['NATIVE_APP', 'WEBVIEW_3102.1']
+Switching to webview: WEBVIEW_3102.1
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Could not switch to webview context
+TIMING END: Phase 9: Webview Context at 2025-12-27 13:10:51.145208 (Duration: 669.13ms)
+TIMING START: Phase 10: App Lifecycle at 2025-12-27 13:10:51.151232
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Terminate app result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Activate app result: True
+TIMING END: Phase 10: App Lifecycle at 2025-12-27 13:10:59.228698 (Duration: 8073.95ms)
+========== ITERATION 2/3 ==========
+TIMING START: Phase 1: Find Elements at 2025-12-27 13:10:59.237112
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found app title element
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #1: 368.02ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #2: 414.29ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #3: 362.55ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #4: 357.94ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #5: 365.4ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+TIMING END: Phase 1: Find Elements at 2025-12-27 13:11:09.609945 (Duration: 10369.84ms)
+TIMING START: Phase 2: Navigate to HTTP at 2025-12-27 13:11:09.615472
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+TIMING END: Phase 2: Navigate to HTTP at 2025-12-27 13:11:13.890326 (Duration: 4271.63ms)
+TIMING START: Phase 3: Enter URL at 2025-12-27 13:11:13.900674
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Navigation bar count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Page source length: 15065 chars
+TIMING END: Phase 3: Enter URL at 2025-12-27 13:11:17.521433 (Duration: 3617.59ms)
+TIMING START: Phase 4: Pinch and Home at 2025-12-27 13:11:17.526832
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Pinch gesture result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Home button click: True
+TIMING END: Phase 4: Pinch and Home at 2025-12-27 13:11:21.643638 (Duration: 4113.35ms)
+TIMING START: Phase 5: Element Properties at 2025-12-27 13:11:21.649005
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+App title element count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element text: AWS Device Farm Sample app
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Contexts: ['NATIVE_APP']
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Screenshot captured: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Clear element result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Attribute 'name': AWS Device Farm Sample app
+TIMING END: Phase 5: Element Properties at 2025-12-27 13:11:44.271704 (Duration: 22619.7ms)
+TIMING START: Phase 6: Touch Actions at 2025-12-27 13:11:44.276727
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (196, 125) result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element rect: {'x': 58, 'y': 113, 'width': 277, 'height': 24}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Long press at (100, 200) result: True
+TIMING END: Phase 6: Touch Actions at 2025-12-27 13:11:48.542102 (Duration: 4261.97ms)
+TIMING START: Phase 7: Window and Swipe at 2025-12-27 13:11:48.547513
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Window dimensions: 393x852
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Swipe down result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (100, 200) result: True
+TIMING END: Phase 7: Window and Swipe at 2025-12-27 13:11:50.834900 (Duration: 2283.85ms)
+TIMING START: Phase 8: HTTP and Go at 2025-12-27 13:11:50.840285
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Go button click: True
+TIMING END: Phase 8: HTTP and Go at 2025-12-27 13:11:59.256167 (Duration: 8412.46ms)
+TIMING START: Phase 9: Webview Context at 2025-12-27 13:11:59.263141
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Available contexts: ['NATIVE_APP', 'WEBVIEW_3113.1']
+Switching to webview: WEBVIEW_3113.1
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Could not switch to webview context
+TIMING END: Phase 9: Webview Context at 2025-12-27 13:11:59.913355 (Duration: 646.89ms)
+TIMING START: Phase 10: App Lifecycle at 2025-12-27 13:11:59.918943
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Terminate app result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Activate app result: True
+TIMING END: Phase 10: App Lifecycle at 2025-12-27 13:12:08.113124 (Duration: 8191.13ms)
+========== ITERATION 3/3 ==========
+TIMING START: Phase 1: Find Elements at 2025-12-27 13:12:08.120055
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found app title element
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #1: 371.17ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #2: 373.05ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #3: 356.52ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #4: 347.55ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Find #5: 364.14ms
+[ WARN ] Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Displayed: True, Enabled: true
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Found 5 buttons
+TIMING END: Phase 1: Find Elements at 2025-12-27 13:12:18.440364 (Duration: 10317.4ms)
+TIMING START: Phase 2: Navigate to HTTP at 2025-12-27 13:12:18.445229
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+TIMING END: Phase 2: Navigate to HTTP at 2025-12-27 13:12:22.707952 (Duration: 4259.31ms)
+TIMING START: Phase 3: Enter URL at 2025-12-27 13:12:22.713434
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Navigation bar count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Page source length: 15065 chars
+TIMING END: Phase 3: Enter URL at 2025-12-27 13:12:26.320824 (Duration: 3603.89ms)
+TIMING START: Phase 4: Pinch and Home at 2025-12-27 13:12:26.325726
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Pinch gesture result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Home button click: True
+TIMING END: Phase 4: Pinch and Home at 2025-12-27 13:12:30.423230 (Duration: 4094.5ms)
+TIMING START: Phase 5: Element Properties at 2025-12-27 13:12:30.428052
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+App title element count: 1
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element text: AWS Device Farm Sample app
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Contexts: ['NATIVE_APP']
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Screenshot captured: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Clear element result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Attribute 'name': AWS Device Farm Sample app
+TIMING END: Phase 5: Element Properties at 2025-12-27 13:12:52.931030 (Duration: 22499.27ms)
+TIMING START: Phase 6: Touch Actions at 2025-12-27 13:12:52.936109
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (196, 125) result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Element rect: {'x': 58, 'y': 113, 'width': 277, 'height': 24}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Long press at (100, 200) result: True
+TIMING END: Phase 6: Touch Actions at 2025-12-27 13:12:57.230581 (Duration: 4291.37ms)
+TIMING START: Phase 7: Window and Swipe at 2025-12-27 13:12:57.235804
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Window dimensions: 393x852
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Swipe down result: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Tap at (100, 200) result: True
+TIMING END: Phase 7: Window and Swipe at 2025-12-27 13:12:59.630831 (Duration: 2391.68ms)
+TIMING START: Phase 8: HTTP and Go at 2025-12-27 13:12:59.635819
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+HTTP button click: True
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Entered URL: http://www.columbia.edu/~fdc/sample.html
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Go button click: True
+TIMING END: Phase 8: HTTP and Go at 2025-12-27 13:13:08.086544 (Duration: 8447.66ms)
+TIMING START: Phase 9: Webview Context at 2025-12-27 13:13:08.091960
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Available contexts: ['NATIVE_APP', 'WEBVIEW_3118.1']
+Switching to webview: WEBVIEW_3118.1
+[ WARN ] Keyword 'NONE' could not be run on failure: No keyword with name 'NONE' found.
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... /home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+Could not switch to webview context
+TIMING END: Phase 9: Webview Context at 2025-12-27 13:13:08.739289 (Duration: 644.32ms)
+========== ALL 3 ITERATIONS COMPLETE ==========
+========================================
+iOS TEST SUITE COMPLETE
+Platform: lambdatest
+Iterations: 3
+Total Execution Time: 186123.72ms
+========================================
+.TIMING START: TEARDOWN: Close App at 2025-12-27 13:13:08.754935
+/home/app/.pyenv/versions/3.9.1/lib/python3.9/site-packages/appium/webdriver/appium_connection.py:64: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+TIMING END: TEARDOWN: Close App at 2025-12-27 13:13:08.978011 (Duration: 219.72ms)
+================================================================================
+DETAILED TIMING SUMMARY
+================================================================================
+Platform: lambdatest
+Test Start: 2025-12-27 13:09:37.328699
+Test End: 2025-12-27 13:13:08.985309
+Total Duration: 211658.16ms (211.65816s)
+--------------------------------------------------------------------------------
+STEP-BY-STEP BREAKDOWN:
+--------------------------------------------------------------------------------
+1. SETUP: Open iOS App on lambdatest
+- Start: 2025-12-27 13:09:37.335914
+- End: 2025-12-27 13:10:02.573975
+- Duration: 25222.79ms (11.92% of total)
+--------------------------------------------------------------------------------
+2. Phase 1: Find Elements
+- Start: 2025-12-27 13:10:02.703866
+- End: 2025-12-27 13:10:13.344000
+- Duration: 10636.45ms (5.03% of total)
+--------------------------------------------------------------------------------
+3. Phase 2: Navigate to HTTP
+- Start: 2025-12-27 13:10:13.349636
+- End: 2025-12-27 13:10:17.346473
+- Duration: 3993.43ms (1.89% of total)
+--------------------------------------------------------------------------------
+4. Phase 3: Enter URL
+- Start: 2025-12-27 13:10:17.352130
+- End: 2025-12-27 13:10:20.505342
+- Duration: 3150.25ms (1.49% of total)
+--------------------------------------------------------------------------------
+5. Phase 4: Pinch and Home
+- Start: 2025-12-27 13:10:20.510244
+- End: 2025-12-27 13:10:24.008336
+- Duration: 3494.31ms (1.65% of total)
+--------------------------------------------------------------------------------
+6. Phase 5: Element Properties
+- Start: 2025-12-27 13:10:24.015149
+- End: 2025-12-27 13:10:37.102971
+- Duration: 13084.86ms (6.18% of total)
+--------------------------------------------------------------------------------
+7. Phase 6: Touch Actions
+- Start: 2025-12-27 13:10:37.109818
+- End: 2025-12-27 13:10:41.080011
+- Duration: 3966.76ms (1.87% of total)
+--------------------------------------------------------------------------------
+8. Phase 7: Window and Swipe
+- Start: 2025-12-27 13:10:41.085191
+- End: 2025-12-27 13:10:43.068788
+- Duration: 1980.27ms (0.94% of total)
+--------------------------------------------------------------------------------
+9. Phase 8: HTTP and Go
+- Start: 2025-12-27 13:10:43.074573
+- End: 2025-12-27 13:10:50.467715
+- Duration: 7389.85ms (3.49% of total)
+--------------------------------------------------------------------------------
+10. Phase 9: Webview Context
+- Start: 2025-12-27 13:10:50.472720
+- End: 2025-12-27 13:10:51.145208
+- Duration: 669.13ms (0.32% of total)
+--------------------------------------------------------------------------------
+11. Phase 10: App Lifecycle
+- Start: 2025-12-27 13:10:51.151232
+- End: 2025-12-27 13:10:59.228698
+- Duration: 8073.95ms (3.81% of total)
+--------------------------------------------------------------------------------
+12. Phase 1: Find Elements
+- Start: 2025-12-27 13:10:59.237112
+- End: 2025-12-27 13:11:09.609945
+- Duration: 10369.84ms (4.9% of total)
+--------------------------------------------------------------------------------
+13. Phase 2: Navigate to HTTP
+- Start: 2025-12-27 13:11:09.615472
+- End: 2025-12-27 13:11:13.890326
+- Duration: 4271.63ms (2.02% of total)
+--------------------------------------------------------------------------------
+14. Phase 3: Enter URL
+- Start: 2025-12-27 13:11:13.900674
+- End: 2025-12-27 13:11:17.521433
+- Duration: 3617.59ms (1.71% of total)
+--------------------------------------------------------------------------------
+15. Phase 4: Pinch and Home
+- Start: 2025-12-27 13:11:17.526832
+- End: 2025-12-27 13:11:21.643638
+- Duration: 4113.35ms (1.94% of total)
+--------------------------------------------------------------------------------
+16. Phase 5: Element Properties
+- Start: 2025-12-27 13:11:21.649005
+- End: 2025-12-27 13:11:44.271704
+- Duration: 22619.7ms (10.69% of total)
+--------------------------------------------------------------------------------
+17. Phase 6: Touch Actions
+- Start: 2025-12-27 13:11:44.276727
+- End: 2025-12-27 13:11:48.542102
+- Duration: 4261.97ms (2.01% of total)
+--------------------------------------------------------------------------------
+18. Phase 7: Window and Swipe
+- Start: 2025-12-27 13:11:48.547513
+- End: 2025-12-27 13:11:50.834900
+- Duration: 2283.85ms (1.08% of total)
+--------------------------------------------------------------------------------
+19. Phase 8: HTTP and Go
+- Start: 2025-12-27 13:11:50.840285
+- End: 2025-12-27 13:11:59.256167
+- Duration: 8412.46ms (3.97% of total)
+--------------------------------------------------------------------------------
+20. Phase 9: Webview Context
+- Start: 2025-12-27 13:11:59.263141
+- End: 2025-12-27 13:11:59.913355
+- Duration: 646.89ms (0.31% of total)
+--------------------------------------------------------------------------------
+21. Phase 10: App Lifecycle
+- Start: 2025-12-27 13:11:59.918943
+- End: 2025-12-27 13:12:08.113124
+- Duration: 8191.13ms (3.87% of total)
+--------------------------------------------------------------------------------
+22. Phase 1: Find Elements
+- Start: 2025-12-27 13:12:08.120055
+- End: 2025-12-27 13:12:18.440364
+- Duration: 10317.4ms (4.87% of total)
+--------------------------------------------------------------------------------
+23. Phase 2: Navigate to HTTP
+- Start: 2025-12-27 13:12:18.445229
+- End: 2025-12-27 13:12:22.707952
+- Duration: 4259.31ms (2.01% of total)
+--------------------------------------------------------------------------------
+24. Phase 3: Enter URL
+- Start: 2025-12-27 13:12:22.713434
+- End: 2025-12-27 13:12:26.320824
+- Duration: 3603.89ms (1.7% of total)
+--------------------------------------------------------------------------------
+25. Phase 4: Pinch and Home
+- Start: 2025-12-27 13:12:26.325726
+- End: 2025-12-27 13:12:30.423230
+- Duration: 4094.5ms (1.93% of total)
+--------------------------------------------------------------------------------
+26. Phase 5: Element Properties
+- Start: 2025-12-27 13:12:30.428052
+- End: 2025-12-27 13:12:52.931030
+- Duration: 22499.27ms (10.63% of total)
+--------------------------------------------------------------------------------
+27. Phase 6: Touch Actions
+- Start: 2025-12-27 13:12:52.936109
+- End: 2025-12-27 13:12:57.230581
+- Duration: 4291.37ms (2.03% of total)
+--------------------------------------------------------------------------------
+28. Phase 7: Window and Swipe
+- Start: 2025-12-27 13:12:57.235804
+- End: 2025-12-27 13:12:59.630831
+- Duration: 2391.68ms (1.13% of total)
+--------------------------------------------------------------------------------
+29. Phase 8: HTTP and Go
+- Start: 2025-12-27 13:12:59.635819
+- End: 2025-12-27 13:13:08.086544
+- Duration: 8447.66ms (3.99% of total)
+--------------------------------------------------------------------------------
+30. Phase 9: Webview Context
+- Start: 2025-12-27 13:13:08.091960
+- End: 2025-12-27 13:13:08.739289
+- Duration: 644.32ms (0.3% of total)
+--------------------------------------------------------------------------------
+31. TEARDOWN: Close App
+- Start: 2025-12-27 13:13:08.754935
+- End: 2025-12-27 13:13:08.978011
+- Duration: 219.72ms (0.1% of total)
+--------------------------------------------------------------------------------
+================================================================================
+END OF TIMING SUMMARY
+================================================================================
+
+========== HTTP TRACE SUMMARY ==========
+Total Commands: 236
+Total HTTP Time (lambdatest): 181732.9906374216ms
+Total Gap Time (Robot/Client): 29896.351099014282ms
+iOS Base Test Multiple Iterations :: Executes complete iOS test su... | PASS |
+------------------------------------------------------------------------------
+UnifiedTestiOS :: Unified iOS Test Suite - Supports BrowserStack, ... | PASS |
+2 tests, 2 passed, 0 failed
+==============================================================================
+Output:  /home/app/robot/BrowserStackRobotFramework/output.xml
+Log:     /home/app/robot/BrowserStackRobotFramework/log.html
+Report:  /home/app/robot/BrowserStackRobotFramework/report.html
+[app@performancetest-auto-001-ec2-use1b-prod BrowserStackRobotFramework]$ ls -la detailed_trace_*
+-rw-r--r--. 1 app app 22162 Dec 16 12:40 detailed_trace_1.csv
+-rw-r--r--. 1 app app 27905 Dec 16 12:40 detailed_trace_1.txt
+-rw-r-----. 1 app app 19174 Dec 19 18:54 detailed_trace_20251219_180401.csv
+-rw-r-----. 1 app app 22705 Dec 19 18:54 detailed_trace_20251219_180401.txt
+-rw-r-----. 1 app app 18952 Dec 19 18:54 detailed_trace_20251219_180932.csv
+-rw-r-----. 1 app app 22497 Dec 19 18:54 detailed_trace_20251219_180932.txt
+-rw-r-----. 1 app app 20960 Dec 19 18:54 detailed_trace_20251219_180939.csv
+-rw-r-----. 1 app app 24473 Dec 19 18:54 detailed_trace_20251219_180939.txt
+-rw-r-----. 1 app app 17995 Dec 19 18:54 detailed_trace_20251219_181007.csv
+-rw-r-----. 1 app app 21561 Dec 19 18:54 detailed_trace_20251219_181007.txt
+-rw-r-----. 1 app app 18546 Dec 19 18:54 detailed_trace_20251219_181236.csv
+-rw-r-----. 1 app app 22081 Dec 19 18:54 detailed_trace_20251219_181236.txt
+-rw-r-----. 1 app app 18843 Dec 19 18:54 detailed_trace_20251219_181243.csv
+-rw-r-----. 1 app app 22393 Dec 19 18:54 detailed_trace_20251219_181243.txt
+-rw-r-----. 1 app app 20597 Dec 19 18:54 detailed_trace_20251219_181305.csv
+-rw-r-----. 1 app app 24265 Dec 19 18:54 detailed_trace_20251219_181305.txt
+-rw-r-----. 1 app app 19118 Dec 19 18:54 detailed_trace_20251219_181326.csv
+-rw-r-----. 1 app app 22705 Dec 19 18:54 detailed_trace_20251219_181326.txt
+-rw-r-----. 1 app app 19824 Dec 19 18:54 detailed_trace_20251219_181638.csv
+-rw-r-----. 1 app app 23225 Dec 19 18:54 detailed_trace_20251219_181638.txt
+-rw-r-----. 1 app app 19497 Dec 19 18:54 detailed_trace_20251219_181651.csv
+-rw-r-----. 1 app app 23017 Dec 19 18:54 detailed_trace_20251219_181651.txt
+-rw-r-----. 1 app app 20307 Dec 19 18:54 detailed_trace_20251219_181653.csv
+-rw-r-----. 1 app app 23849 Dec 19 18:54 detailed_trace_20251219_181653.txt
+-rw-r-----. 1 app app 22001 Dec 19 18:54 detailed_trace_20251219_181705.csv
+-rw-r-----. 1 app app 25513 Dec 19 18:54 detailed_trace_20251219_181705.txt
+-rw-r-----. 1 app app 20188 Dec 19 18:54 detailed_trace_20251219_181736.csv
+-rw-r-----. 1 app app 23849 Dec 19 18:54 detailed_trace_20251219_181736.txt
+-rw-r-----. 1 app app 18381 Dec 19 18:54 detailed_trace_20251219_181755.csv
+-rw-r-----. 1 app app 21977 Dec 19 18:54 detailed_trace_20251219_181755.txt
+-rw-r-----. 1 app app 20478 Dec 19 18:54 detailed_trace_20251219_181813.csv
+-rw-r-----. 1 app app 24161 Dec 19 18:54 detailed_trace_20251219_181813.txt
+-rw-r-----. 1 app app 20610 Dec 19 18:54 detailed_trace_20251219_181835.csv
+-rw-r-----. 1 app app 24265 Dec 19 18:54 detailed_trace_20251219_181835.txt
+-rw-r-----. 1 app app 19855 Dec 19 18:54 detailed_trace_20251219_181851.csv
+-rw-r-----. 1 app app 23537 Dec 19 18:54 detailed_trace_20251219_181851.txt
+-rw-r-----. 1 app app 19031 Dec 19 18:54 detailed_trace_20251219_181912.csv
+-rw-r-----. 1 app app 22496 Dec 19 18:54 detailed_trace_20251219_181912.txt
+-rw-r-----. 1 app app 18822 Dec 19 18:54 detailed_trace_20251219_181926.csv
+-rw-r-----. 1 app app 22393 Dec 19 18:54 detailed_trace_20251219_181926.txt
+-rw-r-----. 1 app app 20514 Dec 19 18:54 detailed_trace_20251219_182002.csv
+-rw-r-----. 1 app app 23848 Dec 19 18:54 detailed_trace_20251219_182002.txt
+-rw-r-----. 1 app app 18433 Dec 19 18:54 detailed_trace_20251219_183830.csv
+-rw-r-----. 1 app app 21456 Dec 19 18:54 detailed_trace_20251219_183830.txt
+-rw-r-----. 1 app app 18866 Dec 19 18:54 detailed_trace_20251219_183831.csv
+-rw-r-----. 1 app app 21872 Dec 19 18:54 detailed_trace_20251219_183831.txt
+-rw-r-----. 1 app app 22604 Dec 19 18:54 detailed_trace_20251219_183845.csv
+-rw-r-----. 1 app app 25616 Dec 19 18:54 detailed_trace_20251219_183845.txt
+-rw-r-----. 1 app app 20112 Dec 19 18:54 detailed_trace_20251219_183846.csv
+-rw-r-----. 1 app app 23433 Dec 19 18:54 detailed_trace_20251219_183846.txt
+-rw-r-----. 1 app app 22688 Dec 19 18:54 detailed_trace_20251219_183848.csv
+-rw-r-----. 1 app app 25720 Dec 19 18:54 detailed_trace_20251219_183848.txt
+-rw-r-----. 1 app app 21974 Dec 19 18:54 detailed_trace_20251219_183859.csv
+-rw-r-----. 1 app app 24681 Dec 19 18:54 detailed_trace_20251219_183859.txt
+-rw-r-----. 1 app app 24230 Dec 19 18:54 detailed_trace_20251219_183901.csv
+-rw-r-----. 1 app app 27385 Dec 19 18:54 detailed_trace_20251219_183901.txt
+-rw-r-----. 1 app app 22222 Dec 19 18:54 detailed_trace_20251219_183904.csv
+-rw-r-----. 1 app app 25305 Dec 19 18:54 detailed_trace_20251219_183904.txt
+-rw-r-----. 1 app app 22475 Dec 19 18:54 detailed_trace_20251219_183909.csv
+-rw-r-----. 1 app app 25513 Dec 19 18:54 detailed_trace_20251219_183909.txt
+-rw-r-----. 1 app app 19315 Dec 20 05:37 detailed_trace_20251220_052721.csv
+-rw-r-----. 1 app app 22809 Dec 20 05:37 detailed_trace_20251220_052721.txt
+-rw-r-----. 1 app app 19656 Dec 20 05:37 detailed_trace_20251220_053603.csv
+-rw-r-----. 1 app app 23433 Dec 20 05:37 detailed_trace_20251220_053603.txt
+-rw-r-----. 1 app app   750 Dec 27 12:51 detailed_trace_20251227_125119_661.txt
+-rw-r-----. 1 app app   189 Dec 27 12:51 detailed_trace_20251227_125119_663.csv
+-rw-r-----. 1 app app   750 Dec 27 12:51 detailed_trace_20251227_125123_258.txt
+-rw-r-----. 1 app app   189 Dec 27 12:51 detailed_trace_20251227_125123_259.csv
+-rw-r-----. 1 app app   750 Dec 27 12:54 detailed_trace_20251227_125426_812.txt
+-rw-r-----. 1 app app   189 Dec 27 12:54 detailed_trace_20251227_125426_814.csv
+-rw-r-----. 1 app app   189 Dec 27 12:54 detailed_trace_20251227_125430_585.csv
+-rw-r-----. 1 app app   750 Dec 27 12:54 detailed_trace_20251227_125430_585.txt
+-rw-r-----. 1 app app  8764 Dec 27 12:56 detailed_trace_20251227_125647_996.txt
+-rw-r-----. 1 app app  6248 Dec 27 12:56 detailed_trace_20251227_125647_998.csv
+-rw-r-----. 1 app app 25201 Dec 27 13:00 detailed_trace_20251227_130026_560.txt
+-rw-r-----. 1 app app 19218 Dec 27 13:00 detailed_trace_20251227_130026_562.csv
+-rw-r-----. 1 app app  8764 Dec 27 13:09 detailed_trace_20251227_130937_322.txt
+-rw-r-----. 1 app app  6247 Dec 27 13:09 detailed_trace_20251227_130937_323.csv
+-rw-r-----. 1 app app 25201 Dec 27 13:13 detailed_trace_20251227_131309_246.txt
+-rw-r-----. 1 app app 19204 Dec 27 13:13 detailed_trace_20251227_131309_248.csv
+-rw-r--r--. 1 app app 21715 Dec 16 14:55 detailed_trace_2.csv
+-rw-r--r--. 1 app app 27489 Dec 16 14:55 detailed_trace_2.txt
+[app@performancetest-auto-001-ec2-use1b-prod BrowserStackRobotFramework]$
